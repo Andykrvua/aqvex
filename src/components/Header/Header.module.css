@@ -1,0 +1,81 @@
+.header {
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.inner {
+  max-width: var(--max-content-width);
+  margin: 0 auto;
+  padding: 0 48px;
+  height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+/* Figma: icon container is 187×50px */
+.logoImg {
+  width: 187px;
+  height: 50px;
+  object-fit: contain;
+  object-position: left center;
+  display: block;
+}
+
+.searchWrap {
+  position: relative;
+  width: 454px;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+  color: #182A42;
+}
+
+.searchInput {
+  width: 100%;
+  height: 44px;
+  border: none;
+  border-radius: 50px;
+  padding: 0 20px 0 48px;
+  font-size: 16px;
+  color: var(--color-text-primary);
+  background: #F7F8FA;
+  outline: none;
+}
+
+.searchInput::placeholder {
+  color: var(--color-text-primary);
+  opacity: 0.5;
+}
+
+.searchInput:focus {
+  box-shadow: 0 0 0 1.5px var(--color-accent-blue);
+}
+
+@media (max-width: 768px) {
+  .inner {
+    height: auto;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 20px;
+  }
+
+  .searchWrap {
+    width: 100%;
+  }
+}

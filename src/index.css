@@ -1,0 +1,48 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-red: #FF2741;
+  --color-text-primary: #182A42;
+  --color-text-secondary: #8090A4;
+  --color-accent-blue: #43A0FD;
+  --color-gray: #E6E9ED;
+  --color-border: #EBEBEB;
+  --color-light-blue: #E8F4FF;
+  --color-image-bg: #F7F8FA;
+  --color-white: #FFFFFF;
+  --gradient-price: linear-gradient(to right, #003181, #2288ED);
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --max-content-width: 1450px;
+}
+
+html {
+  font-family: var(--font-family);
+  color: var(--color-text-primary);
+  background-color: var(--color-white);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+button {
+  font-family: var(--font-family);
+  cursor: pointer;
+}
+
+input {
+  font-family: var(--font-family);
+}
